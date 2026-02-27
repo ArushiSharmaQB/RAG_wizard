@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+*.sqlite3
+
+# Virtualenv
+.venv/
+env/
+venv/
+ENV/
+
+# Artifacts and data
+artifacts/
+uploads/
+*.zip
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+
+# Mac metadata
+__MACOSX/
+._*
+
+# Logs
+*.log
+
+# Python notebooks
+.ipynb_checkpoints/
+
