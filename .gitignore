@@ -4,35 +4,21 @@ __pycache__/
 *.egg-info/
 dist/
 build/
-.eggs/
-*.egg
-*.sqlite3
 
 # Virtualenv
 .venv/
-env/
-venv/
-ENV/
 
-# Artifacts and data
+# Local generated artifacts / data
 artifacts/
 uploads/
 *.zip
 
-# OS / Editor
+# OS / editor
 .DS_Store
-Thumbs.db
 .vscode/
 .idea/
-*.iml
-
-# Mac metadata
 __MACOSX/
 ._*
 
 # Logs
 *.log
-
-# Python notebooks
-.ipynb_checkpoints/
-
